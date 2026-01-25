@@ -2,9 +2,9 @@
   <div class="not-found-page">
     <h1 class="error-code">404</h1>
     <p class="emoji">🤷‍♂️</p>
-    <h2>Страница не найдена</h2>
-    <p class="message">Такой страницы не существует. Может, она убежала?</p>
-    <router-link to="/" class="btn btn-primary"> ← На главную </router-link>
+    <h2>Not found</h2>
+    <p class="message">This page does't exit. What ar u doing here&</p>
+    <router-link to="/" class="btn btn-primary"> ← to main </router-link>
   </div>
 </template>
 
