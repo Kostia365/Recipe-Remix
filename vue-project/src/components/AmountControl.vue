@@ -11,7 +11,7 @@
 <script>
 export default {
   name: 'AmountControl',
-
+// задал текущее значение в реальном времени для v-model
   props: {
     modelValue: {
       type: Number,
@@ -25,12 +25,13 @@ export default {
       type: Number,
       default: 0,
     },
+    // еденица измерения
     unit: {
       type: String,
       default: '',
     },
   },
-
+// обновление значения
   emits: ['update:modelValue'],
 
   methods: {

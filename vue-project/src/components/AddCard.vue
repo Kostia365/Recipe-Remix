@@ -8,7 +8,6 @@
 <script>
 export default {
   name: 'AddCard',
-
   props: {
     text: {
       type: String,
